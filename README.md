@@ -60,7 +60,7 @@ npm install
 npm run dev
 ```
 
-The backend will run on `http://localhost:5000`
+The backend will run on `http://localhost:`
 
 ### Frontend Setup
 
